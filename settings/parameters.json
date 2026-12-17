@@ -1,0 +1,832 @@
+[
+  {
+    "name": "Rice123",
+    "file": "inputs/Rice123.mat",
+    "classes": 2,
+    "gas": false,
+    "sha256": "0729828cb0dc46ce9373a2aebf07f6be9efa2674175746e044f9d3f6454cb99b",
+    "target_samples": 1204,
+    "runs": [
+      {
+        "seed": 1,
+        "split_sha256": "c50a88b130a0d98709df3bdaf4cdcec88f4bbfaefed2dfea9e667bb0c173a849",
+        "parameters": {
+          "regular_exponent": -8,
+          "p3": 0.1,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 2,
+        "split_sha256": "4e48926eb02879188b16adbef25fabee8f12e59bce05d280f9d836c992f2c7d3",
+        "parameters": {
+          "regular_exponent": -8,
+          "p3": 0.1,
+          "RD": 0.3,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 3,
+        "split_sha256": "95d1d7e8b0094c3fc03f5dcf7dd44439a2c24ed57296a858ec9e51768a77af72",
+        "parameters": {
+          "regular_exponent": -8,
+          "p3": 0.3,
+          "RD": 0.3,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 4,
+        "split_sha256": "519c27eb7a9ac29f5e10aada9a5c10a150ff44f9c0871b5b645753f92ece4aea",
+        "parameters": {
+          "regular_exponent": 2,
+          "p3": 0.3,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 5,
+        "split_sha256": "cc545122ecaa4edc93de2101d9b591e35fdbf385279e0434652d4ea1d0963a99",
+        "parameters": {
+          "regular_exponent": -2,
+          "p3": 0.3,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 6,
+        "split_sha256": "c6480dda605eb71ee02f622ff6290b8b4e50b92bdaf9df222f54a3c1b53ddad2",
+        "parameters": {
+          "regular_exponent": -8,
+          "p3": 0.3,
+          "RD": 0.5,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 7,
+        "split_sha256": "60a4a877ee638007f8c873752333cc0f8cd27d92c337dc80d99bbf5060d7cf00",
+        "parameters": {
+          "regular_exponent": -8,
+          "p3": 0.1,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 8,
+        "split_sha256": "bf7a76a14c94962889804588b767c3b3e9a820a4e5f95f6a759f18e8ecb17fcf",
+        "parameters": {
+          "regular_exponent": -8,
+          "p3": 0.5,
+          "RD": 0.5,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 9,
+        "split_sha256": "54f87d0ce237ab0eee7e6fc513f8692a7ca9101c9fc7661bcecf6a62ce62d19f",
+        "parameters": {
+          "regular_exponent": -4,
+          "p3": 0.3,
+          "RD": 0.7,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 10,
+        "split_sha256": "43abc4723c4e86446d3e0ecb01a600b56ef393cf47a49d0fe9923b15a9ceea3a",
+        "parameters": {
+          "regular_exponent": -6,
+          "p3": 0.1,
+          "RD": 0.5,
+          "rounds": 100
+        }
+      }
+    ]
+  },
+  {
+    "name": "CS2R",
+    "file": "inputs/CS2R.mat",
+    "classes": 2,
+    "gas": false,
+    "sha256": "9a612cced64b041dc1346aa623df1c57534bfdf1bcc9da5b7f5d789221439081",
+    "target_samples": 1978,
+    "runs": [
+      {
+        "seed": 1,
+        "split_sha256": "b2dcac41da1e11bfb84b431bbc67f717c9d1c25d20d154c50e5ff8b3582b0058",
+        "parameters": {
+          "regular_exponent": 0,
+          "p3": 0.3,
+          "RD": 0.1,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 2,
+        "split_sha256": "23c6b11e057669d6bccf159246804b096fc90a52e89a44ad971774445ecb89a2",
+        "parameters": {
+          "regular_exponent": -4,
+          "p3": 0.3,
+          "RD": 0.7,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 3,
+        "split_sha256": "4aacb4e6a3dda613d704be2d524567292c2c4968855db37811ce0a9a97947f75",
+        "parameters": {
+          "regular_exponent": -8,
+          "p3": 0.7,
+          "RD": 0.7,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 4,
+        "split_sha256": "22da3465131cedf30d742e913726904e025716bccbae8c5c449257681150d978",
+        "parameters": {
+          "regular_exponent": 0,
+          "p3": 0.5,
+          "RD": 0.1,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 5,
+        "split_sha256": "a2930b78de4cf32d581a31e18a98638f67701772dde8b2ea2fad1a1a6728b229",
+        "parameters": {
+          "regular_exponent": 0,
+          "p3": 0.7,
+          "RD": 0.5,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 6,
+        "split_sha256": "abd5b106493ba098f766621d70e0678da3350935d6b4b27487206df85bb28da3",
+        "parameters": {
+          "regular_exponent": -4,
+          "p3": 0.9,
+          "RD": 0.7,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 7,
+        "split_sha256": "6575d979ae990ba33d489266f80f8a04a09ea816a44eb08abc81e5307d46af9d",
+        "parameters": {
+          "regular_exponent": 0,
+          "p3": 0.3,
+          "RD": 0.5,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 8,
+        "split_sha256": "4018e995a7d19bcde41f57faca50fe74701d6ec42e206ebea7fc5b0a83b41cc7",
+        "parameters": {
+          "regular_exponent": -4,
+          "p3": 0.3,
+          "RD": 0.1,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 9,
+        "split_sha256": "07aeffe5bae09638225e02caa607cb4eb4b37acf2bafa6c59071b833430c4d8c",
+        "parameters": {
+          "regular_exponent": 0,
+          "p3": 0.3,
+          "RD": 0.7,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 10,
+        "split_sha256": "ed0e887347733d47eb6c318a3afa60936c8355096680c2c7f32b158eec09b3cb",
+        "parameters": {
+          "regular_exponent": 0,
+          "p3": 0.7,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      }
+    ]
+  },
+  {
+    "name": "CSR2T",
+    "file": "inputs/CSR2T.mat",
+    "classes": 2,
+    "gas": false,
+    "sha256": "8c35ca7c37ff08d3ad2158b40e954f43c5f1a64a46dfee4a7b9e49eba7c69fba",
+    "target_samples": 1892,
+    "runs": [
+      {
+        "seed": 1,
+        "split_sha256": "037cbdb92154b3af4bc65280f403ecc0493101d88d24a55d39bdb80a64d9f4f8",
+        "parameters": {
+          "regular_exponent": 0,
+          "p3": 0.3,
+          "RD": 0.3,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 2,
+        "split_sha256": "7b9c13e1ecaf2d9cffc8ccbcbc7526878a46f45bbc37d065ea2604523cbcfc82",
+        "parameters": {
+          "regular_exponent": -6,
+          "p3": 0.5,
+          "RD": 0.7,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 3,
+        "split_sha256": "bbacb11a1a7d41d92aeabd4d4e71e7b016ad90e2016285c1abd3f8be294377ba",
+        "parameters": {
+          "regular_exponent": -6,
+          "p3": 0.3,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 4,
+        "split_sha256": "0a0f7651b96d7ceaf4fbac58f2f131bf544104cc5e5517e798238a28d1cf9d02",
+        "parameters": {
+          "regular_exponent": 2,
+          "p3": 0.7,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 5,
+        "split_sha256": "57422528b4b2ea47a7666e268ce2bc9221fd0caa2255ee23ba9243cd4beb55a7",
+        "parameters": {
+          "regular_exponent": -6,
+          "p3": 0.3,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 6,
+        "split_sha256": "9ec8421182752b60cc393272de2e8edbd32231658892639c9a1d8dfe297c4e88",
+        "parameters": {
+          "regular_exponent": -6,
+          "p3": 0.1,
+          "RD": 0.5,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 7,
+        "split_sha256": "2741740b7c6b83fbade9bcfabea7011fc086ea7216f99c19d9532ac70ce53631",
+        "parameters": {
+          "regular_exponent": 0,
+          "p3": 0.1,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 8,
+        "split_sha256": "9bd3cbb2f38d05bb826f816abdc0b3b96bccd35c72f0c221b4ff48ee057ff98a",
+        "parameters": {
+          "regular_exponent": -8,
+          "p3": 0.7,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 9,
+        "split_sha256": "b73ccc002e53ca5bfdd63a76b1645d3f87bc6b9cb526a46338ee528020f771f7",
+        "parameters": {
+          "regular_exponent": -6,
+          "p3": 0.1,
+          "RD": 0.5,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 10,
+        "split_sha256": "57df387939f10ddd2984bd24e6b6bf42dd6cd9ab5e0ccde74b1c1063f30c2855",
+        "parameters": {
+          "regular_exponent": 2,
+          "p3": 0.7,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      }
+    ]
+  },
+  {
+    "name": "SV2C",
+    "file": "inputs/SV2C.mat",
+    "classes": 2,
+    "gas": false,
+    "sha256": "6ac23f78640765e799f8c452d7bdee50b6b8d765f93417daccc7f3a867c6f370",
+    "target_samples": 241,
+    "runs": [
+      {
+        "seed": 1,
+        "split_sha256": "a196b7647a5fb32e2599e66dae66e8e1487113f619705a48356da68ebdf48102",
+        "parameters": {
+          "regular_exponent": 4,
+          "p3": 0.9,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 2,
+        "split_sha256": "38063169825a8e85703ed8a83682464364437616d81398069621de33e4861f9a",
+        "parameters": {
+          "regular_exponent": -4,
+          "p3": 0.9,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 3,
+        "split_sha256": "253edf0d7713f64e213f75c77969e9949888e826e6af98c81c7a136eecb00429",
+        "parameters": {
+          "regular_exponent": 4,
+          "p3": 0.9,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 4,
+        "split_sha256": "f0f20a224760a5573228819f3af24e163fc627e45902fa79b90dcd7ef506308a",
+        "parameters": {
+          "regular_exponent": 6,
+          "p3": 0.9,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 5,
+        "split_sha256": "5efca1083ba2c50b6ab97affec3494ebfef0868cd96a78eae01e7728bd901f25",
+        "parameters": {
+          "regular_exponent": 4,
+          "p3": 0.9,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 6,
+        "split_sha256": "a1d4b838eb5818392824eaf20b2f4289e995269ccd4caab01ddf0d57cf880fde",
+        "parameters": {
+          "regular_exponent": 4,
+          "p3": 0.9,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 7,
+        "split_sha256": "e4a140e3d4bfa823502258b221450feafca48027dab8a43a5c5d69c6542ebaed",
+        "parameters": {
+          "regular_exponent": 8,
+          "p3": 0.9,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 8,
+        "split_sha256": "3702e1167bb29abd25067c9962614380b8f4271fb94b0f6ad2a1c18e2510d061",
+        "parameters": {
+          "regular_exponent": -2,
+          "p3": 0.9,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 9,
+        "split_sha256": "fcdfa5d04f86931579bbc01a34a915afb003c7cefe45f43e3c03c9c8c499f01b",
+        "parameters": {
+          "regular_exponent": 4,
+          "p3": 0.9,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      },
+      {
+        "seed": 10,
+        "split_sha256": "c5dadc97dc334ed8956b3676fdff23cf0383ad5d044c74d005ab6610d6ea4eba",
+        "parameters": {
+          "regular_exponent": 6,
+          "p3": 0.9,
+          "RD": 0.9,
+          "rounds": 100
+        }
+      }
+    ]
+  },
+  {
+    "name": "B62B9",
+    "file": "inputs/B62B9.mat",
+    "classes": 6,
+    "gas": true,
+    "sha256": "f03f792ff30876cbdc44d2877150a91049711a0a268aa90197b8dfa862c1fb1b",
+    "target_samples": 470,
+    "runs": [
+      {
+        "seed": 1,
+        "split_sha256": "3ab3d0b4b3cbe692cbf33a51348f1d546d353fc5ae0b2d77a832526599bbeaf1",
+        "parameters": {
+          "regular_exponent": [
+            -4,
+            -8,
+            0,
+            -8,
+            -4,
+            -4
+          ],
+          "p3": [
+            0.9,
+            0.9,
+            0.9,
+            0.1,
+            0.9,
+            0.9
+          ],
+          "RD": [
+            0.9,
+            0.9,
+            0.9,
+            0.9,
+            0.9,
+            0.9
+          ],
+          "rounds": [
+            28,
+            30,
+            25,
+            26,
+            26,
+            25
+          ]
+        }
+      },
+      {
+        "seed": 2,
+        "split_sha256": "1e8a58f81d46d5f8e7624ebc21eb4a24f2b0ef16f72fb8129a8c9120c5095ab3",
+        "parameters": {
+          "regular_exponent": [
+            -8,
+            -8,
+            0,
+            -4,
+            -4,
+            -8
+          ],
+          "p3": [
+            0.5,
+            0.5,
+            0.9,
+            0.5,
+            0.5,
+            0.9
+          ],
+          "RD": [
+            0.9,
+            0.5,
+            0.9,
+            0.9,
+            0.9,
+            0.7
+          ],
+          "rounds": [
+            29,
+            24,
+            24,
+            30,
+            30,
+            20
+          ]
+        }
+      },
+      {
+        "seed": 3,
+        "split_sha256": "6164c277ddb3f8e0504cdc41a0949db00b16f5c278f9ce935c30b0fc9c041ce3",
+        "parameters": {
+          "regular_exponent": [
+            -4,
+            -8,
+            0,
+            -8,
+            -8,
+            -4
+          ],
+          "p3": [
+            0.1,
+            0.9,
+            0.9,
+            0.9,
+            0.1,
+            0.5
+          ],
+          "RD": [
+            0.7,
+            0.9,
+            0.9,
+            0.7,
+            0.9,
+            0.9
+          ],
+          "rounds": [
+            3,
+            30,
+            24,
+            29,
+            27,
+            25
+          ]
+        }
+      },
+      {
+        "seed": 4,
+        "split_sha256": "0c17ebefd92b8e9d12284d34ad101dd2a2f58fdf52c70e346f4a5e9692ec3ac6",
+        "parameters": {
+          "regular_exponent": [
+            -4,
+            -8,
+            0,
+            -4,
+            -8,
+            -4
+          ],
+          "p3": [
+            0.1,
+            0.1,
+            0.9,
+            0.5,
+            0.5,
+            0.9
+          ],
+          "RD": [
+            0.5,
+            0.9,
+            0.9,
+            0.9,
+            0.5,
+            0.9
+          ],
+          "rounds": [
+            3,
+            30,
+            23,
+            29,
+            25,
+            30
+          ]
+        }
+      },
+      {
+        "seed": 5,
+        "split_sha256": "2d3ef0488e24d337eab4caa7ba435a94fd04842bf3ecc4e0fb6318e95e224a00",
+        "parameters": {
+          "regular_exponent": [
+            -4,
+            -8,
+            0,
+            -4,
+            -4,
+            -4
+          ],
+          "p3": [
+            0.1,
+            0.5,
+            0.9,
+            0.1,
+            0.9,
+            0.9
+          ],
+          "RD": [
+            0.9,
+            0.9,
+            0.9,
+            0.3,
+            0.9,
+            0.9
+          ],
+          "rounds": [
+            1,
+            30,
+            21,
+            30,
+            23,
+            30
+          ]
+        }
+      },
+      {
+        "seed": 6,
+        "split_sha256": "f1fb24dcdcf67c13f2816a111347ddd0733596fe70915faef5fd62c1756d677f",
+        "parameters": {
+          "regular_exponent": [
+            -4,
+            -4,
+            0,
+            -8,
+            -8,
+            -4
+          ],
+          "p3": [
+            0.1,
+            0.5,
+            0.9,
+            0.5,
+            0.5,
+            0.9
+          ],
+          "RD": [
+            0.3,
+            0.9,
+            0.9,
+            0.9,
+            0.5,
+            0.9
+          ],
+          "rounds": [
+            28,
+            21,
+            21,
+            28,
+            28,
+            26
+          ]
+        }
+      },
+      {
+        "seed": 7,
+        "split_sha256": "6fa33e795e442c95e3f2b0ccdaef1511cdbd16b61dabc61f2ed28adb89a20d84",
+        "parameters": {
+          "regular_exponent": [
+            -4,
+            -4,
+            0,
+            0,
+            -8,
+            -8
+          ],
+          "p3": [
+            0.9,
+            0.9,
+            0.9,
+            0.1,
+            0.1,
+            0.9
+          ],
+          "RD": [
+            0.9,
+            0.9,
+            0.9,
+            0.9,
+            0.9,
+            0.9
+          ],
+          "rounds": [
+            29,
+            30,
+            26,
+            28,
+            29,
+            24
+          ]
+        }
+      },
+      {
+        "seed": 8,
+        "split_sha256": "6898b1d6bcd366fa9038b37dda3301a9254560d658188cd8b324746aa6041ab2",
+        "parameters": {
+          "regular_exponent": [
+            -8,
+            -8,
+            0,
+            -8,
+            -4,
+            -4
+          ],
+          "p3": [
+            0.1,
+            0.9,
+            0.9,
+            0.5,
+            0.5,
+            0.9
+          ],
+          "RD": [
+            0.3,
+            0.9,
+            0.9,
+            0.9,
+            0.7,
+            0.7
+          ],
+          "rounds": [
+            1,
+            26,
+            23,
+            30,
+            30,
+            25
+          ]
+        }
+      },
+      {
+        "seed": 9,
+        "split_sha256": "08c869c2c87141a4ff5bf5b7bf5909e9aa88f9631d4d61d03f84878a60652520",
+        "parameters": {
+          "regular_exponent": [
+            -8,
+            -8,
+            0,
+            -8,
+            -8,
+            -8
+          ],
+          "p3": [
+            0.1,
+            0.5,
+            0.9,
+            0.9,
+            0.9,
+            0.5
+          ],
+          "RD": [
+            0.3,
+            0.5,
+            0.9,
+            0.5,
+            0.9,
+            0.7
+          ],
+          "rounds": [
+            3,
+            24,
+            24,
+            28,
+            29,
+            21
+          ]
+        }
+      },
+      {
+        "seed": 10,
+        "split_sha256": "6e4f16dad22c0973a104815eaff2bf7f48338246217d2271c0505e76488a5bc9",
+        "parameters": {
+          "regular_exponent": [
+            -4,
+            -8,
+            0,
+            -8,
+            -4,
+            -8
+          ],
+          "p3": [
+            0.1,
+            0.9,
+            0.9,
+            0.1,
+            0.5,
+            0.9
+          ],
+          "RD": [
+            0.9,
+            0.9,
+            0.9,
+            0.5,
+            0.7,
+            0.9
+          ],
+          "rounds": [
+            26,
+            24,
+            26,
+            30,
+            30,
+            23
+          ]
+        }
+      }
+    ]
+  }
+]

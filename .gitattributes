@@ -1,0 +1,9 @@
+*.m text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+settings/*.json -text
+settings/*.csv -text
+*.mat binary
+*.mexw64 binary
+*.xlsx binary
+*.zip binary
